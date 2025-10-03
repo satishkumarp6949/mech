@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Merch Shop</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .hero {
+      background: linear-gradient(to right, #f8f9fa, #e3e7eb);
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+    }
+    .about-section {
+      padding: 60px 20px;
+    }
+    .about-section h2 {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .about-img {
+      border-radius: 12px;
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+    .team-card {
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .team-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    .team-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    footer {
+      background: #222; color: #ddd; padding: 40px 20px;
+    }
+    footer {
+      background: #222; color: #ddd; padding: 50px 20px;
+    }
+    footer h5 { color: #fff; }
+    footer a { color: #ddd; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    
+    html,body{
+        overflow-x: hidden;
+    }
+    @media (max-width: 450px) {
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      .about-img {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">MerchShop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a href="featured.html" class="nav-link">Featured</a></li>
+        <li class="nav-item"><a href="cat.html" class="nav-link">Categories</a></li>
+        <li class="nav-item"><a href="best.html" class="nav-link">Best Sellers</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero mt-5 pt-5">
+    <div class="container">
+      <h1 data-aos="fade-up">About Us</h1>
+      <p class="lead mt-3" data-aos="fade-up" data-aos-delay="100">Get to know the story behind MerchShop and our vision.</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="about-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6" data-aos="fade-right">
+          <img src="images/fas.jpg" alt="Our Story" class="about-img">
+        </div>
+        <div class="col-md-6" data-aos="fade-left">
+          <h2>Our Story</h2>
+          <p>Founded in 2020, MerchShop started as a small online store dedicated to bringing unique, trendy, and high-quality merchandise to fans worldwide. From humble beginnings, we’ve grown into a global platform trusted by thousands of customers who seek creative products that express their passions and identity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="about-section bg-light">
+    <div class="container text-center">
+      <div class="row g-4">
+        <div class="col-md-6" data-aos="zoom-in">
+          <h2>Our Mission</h2>
+          <p>To empower fans and creators with access to premium merchandise that represents who they are, while ensuring quality, affordability, and sustainability.</p>
+        </div>
+        <div class="col-md-6" data-aos="zoom-in" data-aos-delay="100">
+          <h2>Our Vision</h2>
+          <p>To become the most trusted destination for unique merchandise worldwide, inspiring people to showcase their identity through fashion and lifestyle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet the Team -->
+  <section class="about-section">
+    <div class="container">
+      <h2 class="text-center mb-5" data-aos="fade-up">Meet the Team</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-left">
+          <div class="card team-card">
+            <img src="images/alex.jpg" alt="Founder">
+            <div class="card-body text-center">
+              <h5 class="card-title">Alex Carter</h5>
+              <p class="card-text">Founder & CEO</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="100">
+          <div class="card team-card">
+            <img src="images/pot.webp" alt="Designer">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sophie Lee</h5>
+              <p class="card-text">Creative Director</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="card team-card">
+            <img src="images/ryan.jpg" alt="Tech Lead">
+            <div class="card-body text-center">
+              <h5 class="card-title">Ryan Smith</h5>
+              <p class="card-text">Tech Lead</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- Footer -->
+<footer id="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h5>About Us</h5>
+        <p>Your go-to shop for stylish, affordable merch. From apparel to accessories, we’ve got you covered.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Home</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#bestsellers">Best Sellers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Contact</h5>
+        <p>Email: support@merchshop.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Bangalore, India</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Newsletter</h5>
+        <form>
+          <input type="email" class="form-control mb-2" placeholder="Enter your email">
+          <button class="btn btn-warning w-100">Subscribe</button>
+        </form>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-3">
+      <p>&copy; 2025 MerchShop. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+  </script>
+</body>
+</html>

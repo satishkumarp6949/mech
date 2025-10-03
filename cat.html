@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop by Categories - Merch Shop</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; background: #fafafa; }
+    .page-hero {
+      background: linear-gradient(to right, #36d1dc, #5b86e5);
+      color: white; text-align: center; padding: 80px 20px;
+    }
+    .page-hero h1 { font-size: 2.5rem; font-weight: bold; }
+    .category-title { margin: 50px 0 20px; font-weight: bold; }
+    .product-card {
+      border: none; background: #fff; border-radius: 12px; transition: 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-6px); box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .product-card img { border-radius: 12px; }
+   footer {
+      background: #222; color: #ddd; padding: 40px 20px;
+    }
+    footer {
+      background: #222; color: #ddd; padding: 50px 20px;
+    }
+    footer h5 { color: #fff; }
+    footer a { color: #ddd; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    
+    html,body{
+        overflow-x: hidden;
+    }
+   /* Mobile adjustments for max-width 450px */
+@media (max-width: 450px) {
+  /* Hero section */
+  .page-hero {
+    padding: 50px 15px;
+  }
+  .page-hero h1 {
+    font-size: 1.8rem;
+  }
+  .page-hero p {
+    font-size: 1rem;
+  }
+
+  /* Category Titles */
+  .category-title {
+    font-size: 1.4rem;
+    margin: 30px 0 15px;
+  }
+
+  /* Product Cards */
+  .product-card {
+    padding: 25px;
+  }
+  .product-card img {
+    width: 220px;   /* smaller images for mobile */
+    height: 200px;
+  }
+  .product-card h6 {
+    font-size: 0.9rem;
+  }
+  .product-card p {
+    font-size: 0.85rem;
+  }
+
+  /* Grid spacing */
+  .row.g-4 {
+    row-gap: 15px;
+    column-gap: 10px;
+  }
+
+  /* Footer adjustments */
+  footer .row {
+    flex-direction: column;
+    text-align: center;
+  }
+  footer .col-md-3 {
+    margin-bottom: 20px;
+  }
+  footer .social-icons a {
+    font-size: 1.2rem;
+    margin: 0 5px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">MerchShop</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="featured.html" class="nav-link">Featured</a></li>
+        <li class="nav-item"><a href="cat.html" class="nav-link">Categories</a></li>
+        <li class="nav-item"><a href="best.html" class="nav-link">Best Sellers</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="page-hero" data-aos="fade-down">
+  <h1>Shop by Categories</h1>
+  <p>Browse all our merch collections</p>
+</section>
+
+<!-- T-Shirts -->
+<section class="container py-5">
+  <h2 class="category-title text-center" data-aos="fade-up"><i class="bi bi-tshirt"></i> T-Shirts</h2>
+  <div class="row g-4">
+    <div class="col-md-3 col-6" data-aos="zoom-in">
+      <div class="card product-card p-3 text-center">
+        <img src="images/graphic-tshirts-618scz-1-scaled.jpg" alt="">
+        <h6 class="mt-2">Graphic Tee</h6>
+        <p>$25</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+      <div class="card product-card p-3 text-center">
+        <img src="images/black.avif" alt="">
+        <h6 class="mt-2">Logo Tee</h6>
+        <p>$22</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Hoodies -->
+<section class="container py-5">
+  <h2 class="category-title text-center" data-aos="fade-up"><i class="bi bi-emoji-sunglasses"></i> Hoodies</h2>
+  <div class="row g-4">
+    <div class="col-md-3 col-6" data-aos="zoom-in">
+      <div class="card product-card p-3 text-center">
+        <img src="images/pull.jpg" alt="">
+        <h6 class="mt-2">Classic Hoodie</h6>
+        <p>$40</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+      <div class="card product-card p-3 text-center">
+        <img src="images/hood.jpg" alt="">
+        <h6 class="mt-2">Oversized Hoodie</h6>
+        <p>$50</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bags -->
+<section class="container py-5">
+  <h2 class="category-title text-center" data-aos="fade-up"><i class="bi bi-bag"></i> Bags</h2>
+  <div class="row g-4">
+    <div class="col-md-3 col-6" data-aos="zoom-in">
+      <div class="card product-card p-3 text-center">
+        <img src="images/tote.webp" alt="">
+        <h6 class="mt-2">Tote Bag</h6>
+        <p>$18</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+      <div class="card product-card p-3 text-center">
+        <img src="images/backpack.jpg" alt="">
+        <h6 class="mt-2">Backpack</h6>
+        <p>$35</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mugs -->
+<section class="container py-5">
+  <h2 class="category-title text-center" data-aos="fade-up"><i class="bi bi-cup-hot"></i> Mugs</h2>
+  <div class="row g-4">
+    <div class="col-md-3 col-6" data-aos="zoom-in">
+      <div class="card product-card p-3 text-center">
+        <img src="images/mug.webp" alt="">
+        <h6 class="mt-2">Ceramic Mug</h6>
+        <p>$12</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+      <div class="card product-card p-3 text-center">
+        <img src="images/mugs.jpg" alt="">
+        <h6 class="mt-2">Travel Mug</h6>
+        <p>$15</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Accessories -->
+<section class="container py-5">
+  <h2 class="category-title text-center" data-aos="fade-up"><i class="bi bi-headphones"></i> Accessories</h2>
+  <div class="row g-4">
+    <div class="col-md-3 col-6" data-aos="zoom-in">
+      <div class="card product-card p-3 text-center">
+        <img src="images/case.jpg" alt="">
+        <h6 class="mt-2">Phone Case</h6>
+        <p>$18</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+      <div class="card product-card p-3 text-center">
+        <img src="images/Supreme-Webbing-Keychain-Set-SS23-Multicolor.avif" alt="">
+        <h6 class="mt-2">Keychain</h6>
+        <p>$8</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer id="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h5>About Us</h5>
+        <p>Your go-to shop for stylish, affordable merch. From apparel to accessories, we’ve got you covered.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Home</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#bestsellers">Best Sellers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Contact</h5>
+        <p>Email: support@merchshop.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Bangalore, India</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h5>Newsletter</h5>
+        <form>
+          <input type="email" class="form-control mb-2" placeholder="Enter your email">
+          <button class="btn btn-warning w-100">Subscribe</button>
+        </form>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-3">
+      <p>&copy; 2025 MerchShop. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+</script>
+</body>
+</html>
